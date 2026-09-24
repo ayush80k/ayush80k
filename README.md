@@ -3,9 +3,9 @@ I'm Ayush!
 Currently I'm pursuing B.Tech in Computer Science & Engineering, from Jaipur Engineering College and Research Centre, Jaipur.
 
 Major Languages I know:
-Python,
 C++,
 C,
+Python,
 Java,
 
 Core Subjects I'm familiar with:
